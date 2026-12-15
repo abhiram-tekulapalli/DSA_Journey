@@ -2,18 +2,19 @@ class Solution {
 public:
     vector<int> findDiagonalOrder(vector<vector<int>>& mat) {
         vector<int> ans;
-        int n = mat.size();
-        int m = mat[0].size();
+
+        int m = mat.size();
+        int n = mat[0].size();
 
         int sum = 0;
         bool low = true;
 
-        while (sum < n + m - 1) {
+        while (sum < m + n - 1) {
             if (!low) {
                 for (int i = 0; i <= sum; i++) {
                     int j = sum - i;
 
-                    if (i < n && j < m) {
+                    if (i < m && j < n) {
                         ans.push_back(mat[i][j]);
                     }
                 }
@@ -23,7 +24,7 @@ public:
                 for (int i = sum; i >= 0; i--) {
                     int j = sum - i;
 
-                    if (i < n && j < m) {
+                    if (i < m && j < n) {
                         ans.push_back(mat[i][j]);
                     }
                 }
