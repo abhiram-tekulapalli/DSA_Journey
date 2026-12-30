@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2161-partition-array-according-to-given-pivot](https://github.com/pokephantom98765/DSA_Journey/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/pokephantom98765/DSA_Journey/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/pokephantom98765/DSA_Journey/tree/master/2300-successful-pairs-of-spells-and-potions) |
+| [2348-number-of-zero-filled-subarrays](https://github.com/pokephantom98765/DSA_Journey/tree/master/2348-number-of-zero-filled-subarrays) |
 | [2574-left-and-right-sum-differences](https://github.com/pokephantom98765/DSA_Journey/tree/master/2574-left-and-right-sum-differences) |
 | [2588-count-the-number-of-beautiful-subarrays](https://github.com/pokephantom98765/DSA_Journey/tree/master/2588-count-the-number-of-beautiful-subarrays) |
 | [2643-row-with-maximum-ones](https://github.com/pokephantom98765/DSA_Journey/tree/master/2643-row-with-maximum-ones) |
@@ -173,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0441-arranging-coins](https://github.com/pokephantom98765/DSA_Journey/tree/master/0441-arranging-coins) |
 | [0877-stone-game](https://github.com/pokephantom98765/DSA_Journey/tree/master/0877-stone-game) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/pokephantom98765/DSA_Journey/tree/master/1588-sum-of-all-odd-length-subarrays) |
+| [2348-number-of-zero-filled-subarrays](https://github.com/pokephantom98765/DSA_Journey/tree/master/2348-number-of-zero-filled-subarrays) |
 ## Sorting
 |  |
 | ------- |
