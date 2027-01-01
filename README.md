@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0561-array-partition](https://github.com/pokephantom98765/DSA_Journey/tree/master/0561-array-partition) |
 | [0605-can-place-flowers](https://github.com/pokephantom98765/DSA_Journey/tree/master/0605-can-place-flowers) |
 | [0658-find-k-closest-elements](https://github.com/pokephantom98765/DSA_Journey/tree/master/0658-find-k-closest-elements) |
+| [0674-longest-continuous-increasing-subsequence](https://github.com/pokephantom98765/DSA_Journey/tree/master/0674-longest-continuous-increasing-subsequence) |
 | [0704-binary-search](https://github.com/pokephantom98765/DSA_Journey/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/pokephantom98765/DSA_Journey/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/pokephantom98765/DSA_Journey/tree/master/0724-find-pivot-index) |
