@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0922-sort-array-by-parity-ii](https://github.com/pokephantom98765/DSA_Journey/tree/master/0922-sort-array-by-parity-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/pokephantom98765/DSA_Journey/tree/master/0977-squares-of-a-sorted-array) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/pokephantom98765/DSA_Journey/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1053-previous-permutation-with-one-swap](https://github.com/pokephantom98765/DSA_Journey/tree/master/1053-previous-permutation-with-one-swap) |
 | [1089-duplicate-zeros](https://github.com/pokephantom98765/DSA_Journey/tree/master/1089-duplicate-zeros) |
 | [1207-unique-number-of-occurrences](https://github.com/pokephantom98765/DSA_Journey/tree/master/1207-unique-number-of-occurrences) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/pokephantom98765/DSA_Journey/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
@@ -227,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0410-split-array-largest-sum](https://github.com/pokephantom98765/DSA_Journey/tree/master/0410-split-array-largest-sum) |
 | [0561-array-partition](https://github.com/pokephantom98765/DSA_Journey/tree/master/0561-array-partition) |
 | [0605-can-place-flowers](https://github.com/pokephantom98765/DSA_Journey/tree/master/0605-can-place-flowers) |
+| [1053-previous-permutation-with-one-swap](https://github.com/pokephantom98765/DSA_Journey/tree/master/1053-previous-permutation-with-one-swap) |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/pokephantom98765/DSA_Journey/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
 ## Counting Sort
 |  |
