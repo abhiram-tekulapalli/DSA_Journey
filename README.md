@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1380-lucky-numbers-in-a-matrix](https://github.com/pokephantom98765/DSA_Journey/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/pokephantom98765/DSA_Journey/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/pokephantom98765/DSA_Journey/tree/master/1394-find-lucky-integer-in-an-array) |
+| [1424-diagonal-traverse-ii](https://github.com/pokephantom98765/DSA_Journey/tree/master/1424-diagonal-traverse-ii) |
 | [1437-check-if-all-1s-are-at-least-length-k-places-away](https://github.com/pokephantom98765/DSA_Journey/tree/master/1437-check-if-all-1s-are-at-least-length-k-places-away) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/pokephantom98765/DSA_Journey/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/pokephantom98765/DSA_Journey/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
@@ -213,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/pokephantom98765/DSA_Journey/tree/master/0977-squares-of-a-sorted-array) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/pokephantom98765/DSA_Journey/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/pokephantom98765/DSA_Journey/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1424-diagonal-traverse-ii](https://github.com/pokephantom98765/DSA_Journey/tree/master/1424-diagonal-traverse-ii) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/pokephantom98765/DSA_Journey/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1508-range-sum-of-sorted-subarray-sums](https://github.com/pokephantom98765/DSA_Journey/tree/master/1508-range-sum-of-sorted-subarray-sums) |
 | [1552-magnetic-force-between-two-balls](https://github.com/pokephantom98765/DSA_Journey/tree/master/1552-magnetic-force-between-two-balls) |
@@ -324,6 +326,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/pokephantom98765/DSA_Journey/tree/master/0215-kth-largest-element-in-an-array) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/pokephantom98765/DSA_Journey/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0658-find-k-closest-elements](https://github.com/pokephantom98765/DSA_Journey/tree/master/0658-find-k-closest-elements) |
+| [1424-diagonal-traverse-ii](https://github.com/pokephantom98765/DSA_Journey/tree/master/1424-diagonal-traverse-ii) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/pokephantom98765/DSA_Journey/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Bit Manipulation
 |  |
