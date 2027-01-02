@@ -101,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/pokephantom98765/DSA_Journey/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2348-number-of-zero-filled-subarrays](https://github.com/pokephantom98765/DSA_Journey/tree/master/2348-number-of-zero-filled-subarrays) |
 | [2367-number-of-arithmetic-triplets](https://github.com/pokephantom98765/DSA_Journey/tree/master/2367-number-of-arithmetic-triplets) |
+| [2373-largest-local-values-in-a-matrix](https://github.com/pokephantom98765/DSA_Journey/tree/master/2373-largest-local-values-in-a-matrix) |
 | [2574-left-and-right-sum-differences](https://github.com/pokephantom98765/DSA_Journey/tree/master/2574-left-and-right-sum-differences) |
 | [2588-count-the-number-of-beautiful-subarrays](https://github.com/pokephantom98765/DSA_Journey/tree/master/2588-count-the-number-of-beautiful-subarrays) |
 | [2643-row-with-maximum-ones](https://github.com/pokephantom98765/DSA_Journey/tree/master/2643-row-with-maximum-ones) |
@@ -374,6 +375,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0498-diagonal-traverse](https://github.com/pokephantom98765/DSA_Journey/tree/master/0498-diagonal-traverse) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/pokephantom98765/DSA_Journey/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1901-find-a-peak-element-ii](https://github.com/pokephantom98765/DSA_Journey/tree/master/1901-find-a-peak-element-ii) |
+| [2373-largest-local-values-in-a-matrix](https://github.com/pokephantom98765/DSA_Journey/tree/master/2373-largest-local-values-in-a-matrix) |
 | [2643-row-with-maximum-ones](https://github.com/pokephantom98765/DSA_Journey/tree/master/2643-row-with-maximum-ones) |
 ## Pigeonhole Principle
 |  |
