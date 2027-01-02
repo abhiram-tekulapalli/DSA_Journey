@@ -1,24 +1,29 @@
-
 class Solution {
 public:
     vector<int> luckyNumbers(vector<vector<int>>& matrix) {
         int m = matrix.size();
         int n = matrix[0].size();
+
+        vector<int> rowMin(m, INT_MAX);
+        vector<int> colMax(n, INT_MIN);
+
+        // Step 1: Find minimum of every row
+        // and maximum of every column
+        for (int i = 0; i < m; i++) {
+            for (int j = 0; j < n; j++) {
+                rowMin[i] = min(rowMin[i], matrix[i][j]);
+                colMax[j] = max(colMax[j], matrix[i][j]);
+            }
+        }
+
+        // Step 2: Find lucky numbers
         vector<int> ans;
 
         for (int i = 0; i < m; i++) {
-            int rowMin = *min_element(matrix[i].begin(), matrix[i].end());
-
             for (int j = 0; j < n; j++) {
-                int colMax = INT_MIN;
-
-                for (int k = 0; k < m; k++) {
-                    colMax = max(colMax, matrix[k][j]);
-                }
-
-                if (matrix[i][j] == rowMin && matrix[i][j] == colMax) {
+                if (matrix[i][j] == rowMin[i] &&
+                    matrix[i][j] == colMax[j]) {
                     ans.push_back(matrix[i][j]);
-                    break;
                 }
             }
         }
